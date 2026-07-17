@@ -52,6 +52,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Moving_Castle
       objectReference: {fileID: 0}
+    - target: {fileID: 1568834923312900147, guid: a4e1f70481f758f488fbb5cb10991842, type: 3}
+      propertyPath: m_ForceMeshLod
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3748223930574466405, guid: a4e1f70481f758f488fbb5cb10991842, type: 3}
+      propertyPath: m_ForceMeshLod
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

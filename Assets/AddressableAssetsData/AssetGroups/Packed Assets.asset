@@ -14,7 +14,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
   m_GroupName: Packed Assets
   m_GUID: a956cec99ead6e9498308b0d9f52dcb3
-  m_SerializeEntries: []
+  m_SerializeEntries:
+  - m_GUID: 4b559c26de375424cbdf05b00a9ff7a5
+    m_Address: Assets/Prefabs/LOD/Moving_Castle_LOD.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aa2ff7f4638b49344ade4335a1ca78d2
+    m_Address: Assets/Prefabs/LOD/LOD_Castle.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: fab466ec00cd16745b4db56ab0ce6681, type: 2}
   m_SchemaSet:
